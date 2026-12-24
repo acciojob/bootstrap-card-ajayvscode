@@ -1,16 +1,59 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Cards - Sync5</title>
+  <!-- Bootstrap 4.6 CSS (Required for card-deck) -->
+  <link rel="stylesheet" href="https://jsdelivr.net">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
 
+  <div class="container mt-4">
+    <h1 class="mb-4">Welcome to Sync5</h1>
+
+    <!-- Card Deck Container -->
+    <div class="card-deck">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-header">
+          New Features
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Mobile and Tablet support</h5>
+          <p class="card-text">With this new update you will be able to sync your work across a large number of platforms.</p>
+          <a href="#" class="btn btn-primary">Read more</a>
+        </div>
+      </div>
+
+      <!-- Card 2 (With Danger Background and Muted Text) -->
+      <div class="card bg-danger text-white">
+        <div class="card-header">
+          Alert
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Node Dead</h5>
+          <p class="card-text">Node 5 (east-us) is offline for the last 12 days.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Third Card (Optional/Separate based on the extra news snippet provided) -->
+    <div class="card mt-4">
+      <img src="https://placeholder.com" class="card-img-top" alt="News Banner">
+      <div class="card-body">
+        <h5 class="card-title">President under Pressure</h5>
+        <p class="card-text">The US president is under pressure to respond to a widespread cyber-attack linked to China.</p>
+        <p class="card-text"><small class="text-muted">Last updated 12 mins ago</small></p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap 4 JS Dependencies -->
+  <script src="https://jsdelivr.net"></script>
+  <script src="https://jsdelivr.net"></script>
 </body>
-
 </html>
